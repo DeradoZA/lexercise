@@ -1,0 +1,28 @@
+EveryTrack:
+
+Running Module
+Workout Module
+Lessons / Common Place Book Module
+Reading Module
+Budgeting Module
+
+Tailored Modules --> Modules that have a deeper or more specific set of stats and functionality.
+Generic Modules --> Separated into one time events and long living events. Must provide generic ways to track behaviours or actions.
+
+Tailor Modules:
+
+- These are modules with very specific screens and interactions. Will most likely be developed in tandom with a rich data source [Garmin, Investec API]
+- Might have some idea of being event based, for example with Garmin we may have a web hook or subscriber to update these screens.
+- Must be ideally a one time setup situation.
+
+Generic Modules:
+
+- A way to track any generic event that you want to keep track of.
+- Can be used to track these events, build streaks, hold amount of days in a year events have been completed.
+- Could have something like a big events which consists of smaller events or meta data. Or just single events.
+- The meta data idea could be quite useful. On module setup a user defines the meta data, along with the type of each meta data field.
+- Could borrow from dashboard technologies like Grafana, Instana? Provide a templating setup that a user can define certain things.
+- User can define possibly an event block and a summary block.
+- Give various different ways one can aggregate event data.
+- Events can be one time events which are logged immediately.
+- Events can be long lives events with state that a user must handle.
